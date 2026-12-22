@@ -1,12 +1,12 @@
 # Cámara que Avisa: monitoreo de video por reglas
 
-[![Cámara que Avisa](guia/assets/banner-es.jpg)](https://inematds.github.io/monitoramento-de-video/guia/es/)
+[![Cámara que Avisa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-monitoramento-de-video/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guía de uso
 
-Guía completa (página de inicio y pasos): **https://inematds.github.io/monitoramento-de-video/guia/es/**
+Guía completa (página de inicio y pasos): **https://linnoff88-dev.github.io/arckhe-monitoramento-de-video/guia/es/**
 
 ## Qué es
 
@@ -17,7 +17,7 @@ La idea surgió al ver los 135 videos cortos del canal [OpenViewer](https://www.
 ## Empieza por pedírselo a tu IA
 
 ```
-Descarga https://github.com/inematds/monitoramento-de-video, ejecuta la escena de demostración y muéstrame el informe. Antes de instalar nada, dime qué vas a instalar y espera a que te dé el visto bueno. Después extrae un fotograma de mi video, ayúdame a marcar las zonas y escribe mi archivo regras.yaml.
+Descarga https://github.com/linnoff88-dev/arckhe-monitoramento-de-video, ejecuta la escena de demostración y muéstrame el informe. Antes de instalar nada, dime qué vas a instalar y espera a que te dé el visto bueno. Después extrae un fotograma de mi video, ayúdame a marcar las zonas y escribe mi archivo regras.yaml.
 ```
 
 ## Las reglas
@@ -33,7 +33,7 @@ Descarga https://github.com/inematds/monitoramento-de-video, ejecuta la escena d
 
 ## El proceso, de principio a fin
 
-1. ⚙️ Descarga el kit: `git clone https://github.com/inematds/monitoramento-de-video && cd monitoramento-de-video`
+1. ⚙️ Descarga el kit: `git clone https://github.com/linnoff88-dev/arckhe-monitoramento-de-video && cd monitoramento-de-video`
 2. ⚙️ Instala las dependencias en un entorno aislado: `python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`. Solo se probó en Linux. En Windows, el equivalente sería usar `py` en lugar de `python3` (sin probar).
 3. ⚙️ Prueba el kit sin cámara: `python3 demo.py && python3 vigia.py rodar --video demo/cena.mp4 --regras demo/regras.yaml --marcado`
 4. 🧠 Extrae un fotograma de tu cámara: `python3 vigia.py quadro --video meu.mp4 --saida quadro.jpg`
@@ -53,8 +53,8 @@ Descarga https://github.com/inematds/monitoramento-de-video, ejecuta la escena d
 
 Para construirlo desde cero, consulta [PLAYBOOK.md](PLAYBOOK.md).
 
-Proyectos relacionados: [monitoramento-humano](https://github.com/inematds/monitoramento-humano) (conteo de personas y mapa de calor),
-[monitor-de-obra](https://github.com/inematds/monitor-de-obra), [vigia-de-loja](https://github.com/inematds/vigia-de-loja).
+Proyectos relacionados: [monitoramento-humano](https://github.com/linnoff88-dev/monitoramento-humano) (conteo de personas y mapa de calor),
+[monitor-de-obra](https://github.com/linnoff88-dev/monitor-de-obra), [vigia-de-loja](https://github.com/linnoff88-dev/vigia-de-loja).
 
 ## Instalación técnica
 
@@ -67,4 +67,4 @@ Python 3.10+, `opencv-python-headless`, `numpy`, `pyyaml`. Ejecuta las pruebas c
 | `catalogo.py` | genera `CATALOGO.md` |
 | `regras.exemplo.yaml` | sirve de punto de partida para tus reglas |
 
-Licencia MIT. INEMA.CLUB: https://inema.club
+Licencia MIT. ARCKHÉ AI: https://arckhe
